@@ -1,0 +1,14 @@
+{
+    "category":[
+        {"id":"1", "name":"Head Phones"},
+        {"id":"2", "name":"Watch"},
+        {"id":"3", "name":"Notebook"},
+        {"id":"4", "name":"Sport Products"}
+    ],
+    "products":[
+        {"id":"1", "name":"Hoco Air Pods", "price":"350000", "categoryId":"1"},
+        {"id":"2", "name":"Minber", "price":"150000", "categoryId":"2"},
+        {"id":"3", "name":"Minber", "price":"180000", "categoryId":"3"},
+        {"id":"4", "name":"WHEY protain", "price":"460000", "categoryId":"4"}
+    ]
+}
